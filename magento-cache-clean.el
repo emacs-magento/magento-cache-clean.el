@@ -5,7 +5,7 @@
 ;; Author: Piotr Kwiecinski <piotr.kwiecinski@codemanufacture.com>
 ;; Assisted-by: Claude:claude-opus-5-5
 ;; x-release-please-start-version
-;; Version: 0.1.0
+;; Version: 0.1.1
 ;; x-release-please-end
 ;; Package-Requires: ((emacs "30.1") (transient "0.7.2"))
 ;; Keywords: tools, processes
