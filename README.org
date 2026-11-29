@@ -1,6 +1,8 @@
 #+title: magento-cache-clean.el
 #+author: Piotr Kwiecinski
 
+[[https://melpa.org/#/magento-cache-clean][file:https://melpa.org/packages/magento-cache-clean-badge.svg]]
+
 Emacs integration for [[https://github.com/mage-os/magento-cache-clean][mage-os/magento-cache-clean]], a file watcher based cache cleaner for Magento 2.
 
 * Features
