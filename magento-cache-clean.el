@@ -760,7 +760,7 @@ skipped."
   "Return the cache types to complete in `magento-cache-clean-menu'.
 They are read from the menu root's env.php, falling back to the core
 types.  Other names can still be entered, since cache-clean takes any."
-  (or (ignore-errors
+  (or (ignore-error file-error
         (magento-cache-clean--env-cache-types (plist-get (transient-scope) :root)))
       magento-cache-clean--core-cache-types))
 
